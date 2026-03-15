@@ -1,0 +1,42 @@
+{
+    "balances": {
+        "Nikunj": 480,
+        "Hardik": 460,
+        "Krunal": 680,
+        "Dhruv": 610
+    },
+    "history": [
+        {
+            "date": "2026-03-14 22:40:26",
+            "drinkers": [
+                "Nikunj",
+                "Hardik",
+                "Dhruv"
+            ],
+            "cost_per_person": 20,
+            "total_cost": 60
+        },
+        {
+            "date": "2026-03-14 22:41:15",
+            "action": "Add Funds",
+            "person": "Krunal",
+            "amount": 200
+        },
+        {
+            "date": "2026-03-15 14:12:56",
+            "drinkers": [
+                "Hardik",
+                "Krunal",
+                "Dhruv"
+            ],
+            "cost_per_person": 20,
+            "total_cost": 60
+        },
+        {
+            "date": "2026-03-15 14:13:32",
+            "action": "Add Funds",
+            "person": "Dhruv",
+            "amount": 150
+        }
+    ]
+}
